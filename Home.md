@@ -1,4 +1,4 @@
-Welcome to the [FOSSASIA Summit 20178](http://2018.fossasia.org) wiki!
+Welcome to the [FOSSASIA Summit 2018](http://2018.fossasia.org) wiki!
 
 ## The Event
 The FOSSASIA Summit 2018 is an annual three-day conference on open technologies and society. The event offers lectures and workshops and various events on a multitude of topics including (but not limited to) information technology and the discussion about the opportunities of technological advances on society. Updated information are covered by the [FOSSASIA Blog](http://blog.fossasia.org) and via Twitter ([@fossasia](https://twitter.com/fossasia)).
