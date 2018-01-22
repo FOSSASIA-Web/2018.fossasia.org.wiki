@@ -9,12 +9,10 @@ Bring your infectious enthusiasm to an audience with a short attention span! Dis
 ## Timeslots
 Lightning talk sessions are taking place on Saturday/Day 2 and Sunday/Day 3 of the event. 
 
-The lightning talks on Saturday have a slot of 5 minutes including setup.
-
-On Saturday sessions start at 2:30 pm. On Sunday sessions start at 2:30 pm.
+The lightning talks have a slot of 5 minutes including setup.
 
 ## Registration
-Lightning talk registration is open! Just enter your information on this Wiki page (in the table below). There is no registration deadline. We assign timeslots on a first-come, first-served basis, so if you plan on giving your talk on a specific day, submit it here as soon as possible.
+Lightning talk registration is open! Just enter your information on this Wiki page (in the table below). There is no registration deadline. We assign timeslots on a first-come, first-served basis, so if you plan on giving your talk on a specific day, submit it here as soon as possible. However there is a review to ensure the lightning talks rules (see below) are kept.
 
 **To submit your own Lightning Talk, there are several steps necessary:**
 
@@ -25,18 +23,21 @@ Lightning talk registration is open! Just enter your information on this Wiki pa
 
 **Some more rules:**
 
+* Technical talks are preferred (no sales pitches)
 * Only one lightning talk per person/project/group per day
 * PDF slides only
 * Final time slot assignment only if we have slides. Preliminary slides are okay, you can update your slides until 10:00 am on the day before the talk.
 
 ***
 ## Schedule
-### Lightning Talks - Saturday Day 2
+The exact lightning talks session slot will be decided asap.
+
+### Lightning Talks - Saturday Day, March 24, 2018
 | Time | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
 |---|---|---|---|---|---|---|
 | Time | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
 
-### Lightning Talks - Sunday Day 3
+### Lightning Talks - Sunday Day, March 25, 2018
 | Time | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
 |---|---|---|---|---|---|---|
 | Time | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
