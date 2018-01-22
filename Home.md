@@ -8,7 +8,7 @@ Updated information are covered by the [FOSSASIA Blog](http://blog.fossasia.org)
 As this website is part of a wiki you can contribute information, too. Login or register an account and go ahead.
 
 ## Lightning Talks
-We are using this wiki to coordinate the lightning talk sessions that will take place on Saturday March 24 and Sunday March 25, 2018.
+We are using this wiki to coordinate the [[Lightning Talks|Lightning Talks]] sessions that will take place on Saturday March 24 and Sunday March 25, 2018.
 
 ## News
 Blog: [blog.fossasia.org](http://blog.fossasia.org)
