@@ -1,9 +1,14 @@
 Welcome to the [FOSSASIA Summit 2018](http://2018.fossasia.org) wiki!
 
 ## The Event
-The FOSSASIA Summit 2018 is an annual three-day conference on open technologies and society. The event offers lectures and workshops and various events on a multitude of topics including (but not limited to) information technology and the discussion about the opportunities of technological advances on society. Updated information are covered by the [FOSSASIA Blog](http://blog.fossasia.org) and via Twitter ([@fossasia](https://twitter.com/fossasia)).
+The FOSSASIA Summit 2018 is an annual conference on open technologies and society. The event offers lectures and workshops and various events on a multitude of topics including (but not limited to) information technology and the discussion about the opportunities of technological advances on society. The event will take place at the brandnew Lifelong Learning Institute in Singapore City.
+
+Updated information are covered by the [FOSSASIA Blog](http://blog.fossasia.org) and via Twitter ([@fossasia](https://twitter.com/fossasia)).
 
 As this website is part of a wiki you can contribute information, too. Login or register an account and go ahead.
+
+## Lightning Talks
+We are using this wiki to coordinate the lightning talk sessions that will take place on Saturday March 24 and Sunday March 25, 2018.
 
 ## News
 Blog: [blog.fossasia.org](http://blog.fossasia.org)
