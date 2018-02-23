@@ -40,6 +40,7 @@ The exact lightning talks session slot will be decided asap.
 ### Lightning Talks - Database Track
 
 Date: Saturday, March 24, 2018
+
 Time: 3.30pm - 4pm
 
 | Time | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
