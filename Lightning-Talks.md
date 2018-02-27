@@ -9,7 +9,7 @@ Bring your infectious enthusiasm to an audience with a short attention span! Dis
 ## Timeslots
 Lightning talk sessions are taking place on Saturday/Day 2 and Sunday/Day 3 of the event. 
 
-The lightning talks have a slot of 5 minutes including setup.
+Please have a look at the session schedule of the lightning talk slots. The lightning talks have a slot of either 5 or 10 minutes including setup.
 
 ## Registration
 Lightning talk registration is open! Just enter your information on this Wiki page (in the table below). There is no registration deadline. We assign timeslots on a first-come, first-served basis, so if you plan on giving your talk on a specific day, submit it here as soon as possible. However there is a review to ensure the lightning talks rules (see below) are kept.
@@ -32,18 +32,31 @@ Lightning talk registration is open! Just enter your information on this Wiki pa
 ## Schedule
 The exact lightning talks session slot will be decided asap.
 
-### Lightning Talks - Saturday Day, March 24, 2018
+### Lightning Talks - Sunday, Day 4, March 25, 2018
 | Time | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
 |---|---|---|---|---|---|---|
-| Time | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
+| 12:00 | Publiccode.Asia  | Mario Behling  |  Why is software created using taxpayers’ money not released as Free and Open Source Software? We want legislation requiring that publicly financed software developed for the public sector be made publicly available under a Free and Open Source Software licence. If it is public money, it should be public code as well. Following initiatives across the globe, we are calling for the release of code that is paid by the public. Code paid by the people should be available to the people! | open source, free software, public code  | https://publiccode.asia  | Slides  |
+| 12:10 | Cloud and Your FOSS Customize Own Distro  | Ko Ko Ye  |  Cloud - OpenStack, Juju Charms and Desktop Own OS Customization and Differences | linux, distro  | Links  | Slides  |
+| 12:20 | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
+| 12:30 | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
+| 12:40 | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
+| 12:50 | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
+
+End of lightning talks: 13:00pm
 
 ### Lightning Talks - Database Track
 
 Date: Saturday, March 24, 2018
 
-Time: 3.30pm - 4pm
+Time: 10:00am - 10:30am
 
 | Time | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
 |---|---|---|---|---|---|---|
-| 3.30pm | Turning software into computer chips - Hastlayer | Zoltán Lehóczky |  Hastlayer turns performance-critical sections of .NET programs into computer chips. You can still update your software, but it will be a whole lot faster and more power efficient. | FPGA, .NET, performance | https://hastlayer.com | demo only |
-| Time | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
+| 10:00 | Lightning Talk Rules  | FOSSASIA Moderator  |  What are the rules of lighting talks | lightning talks  | Links  | Slides  |
+| 10.05 | Turning software into computer chips - Hastlayer | Zoltán Lehóczky |  Hastlayer turns performance-critical sections of .NET programs into computer chips. You can still update your software, but it will be a whole lot faster and more power efficient. | FPGA, .NET, performance | https://hastlayer.com | demo only |
+| 10.10 | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
+| 10:15 | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
+| 10:20 | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
+| 10:25 | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
+
+End of lightning talks: 10:30am
