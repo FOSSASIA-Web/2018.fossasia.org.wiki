@@ -45,4 +45,5 @@ Time: 3.30pm - 4pm
 
 | Time | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
 |---|---|---|---|---|---|---|
+| 3.30pm | Turning software into computer chips - Hastlayer | Zoltán Lehóczky |  Hastlayer turns performance-critical sections of .NET programs into computer chips. You can still update your software, but it will be a whole lot faster and more power efficient. | FPGA, .NET, performance | https://hastlayer.com | demo only |
 | Time | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
