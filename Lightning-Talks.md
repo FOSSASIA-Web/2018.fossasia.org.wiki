@@ -38,7 +38,7 @@ The exact lightning talks session slot will be decided asap.
 | 12:00 | Publiccode.Asia  | Mario Behling  |  Why is software created using taxpayers’ money not released as Free and Open Source Software? We want legislation requiring that publicly financed software developed for the public sector be made publicly available under a Free and Open Source Software licence. | open source, free software  | [Website](https://publiccode.asia)  | Slides  |
 | 12:10 | Cloud and Your FOSS Customize Own Distro  | Ko Ko Ye  |  Cloud - OpenStack, Juju Charms and Desktop Own OS Customization and Differences | linux, distro  | Links  | Slides  |
 | 12:20 | Grafana: The beauty of metric visualization | [Fatima Rafiqui](https://fatimarafiqui.com/github)  | Grafana is an open source server platform for metric visualization which enables to query, analyse, alert on and understand metrics no matter where the data is stored. It opens new possibilities of metric analysis and fosters a data driven culture. | Grafana, Data Visualization, Graphs, Heatmaps, InfluxDB  | [Grafana](https://grafana.com/)| Slides  |
-| 12:30 | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
+| 12.30 | Turning software into computer chips - Hastlayer | [Zoltán Lehóczky](https://github.com/Piedone) |  Hastlayer turns performance-critical sections of .NET programs into computer chips. You can still update your software, but it will be a whole lot faster and more power efficient. | FPGA, .NET, performance | https://hastlayer.com | demo only |
 | 12:40 | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
 | 12:50 | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
 
@@ -53,7 +53,7 @@ Time: 10:00am - 10:30am
 | Time | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
 |---|---|---|---|---|---|---|
 | 10:00 | Lightning Talk Rules  | FOSSASIA Moderator  |  What are the rules of lighting talks | lightning talks  | Links  | Slides  |
-| 10.05 | Turning software into computer chips - Hastlayer | Zoltán Lehóczky |  Hastlayer turns performance-critical sections of .NET programs into computer chips. You can still update your software, but it will be a whole lot faster and more power efficient. | FPGA, .NET, performance | https://hastlayer.com | demo only |
+| 10.05 | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
 | 10.10 | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
 | 10:15 | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
 | 10:20 | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
