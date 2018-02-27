@@ -35,7 +35,7 @@ The exact lightning talks session slot will be decided asap.
 ### Lightning Talks - Sunday, Day 4, March 25, 2018
 | Time | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
 |---|---|---|---|---|---|---|
-| 12:00 | Publiccode.Asia  | Mario Behling  |  Why is software created using taxpayers’ money not released as Free and Open Source Software? We want legislation requiring that publicly financed software developed for the public sector be made publicly available under a Free and Open Source Software licence.  | [Website](https://publiccode.asia)  | Slides  |
+| 12:00 | Publiccode.Asia  | Mario Behling  |  Why is software created using taxpayers’ money not released as Free and Open Source Software? We want legislation requiring that publicly financed software developed for the public sector be made publicly available under a Free and Open Source Software licence. | open source, free software  | [Website](https://publiccode.asia)  | Slides  |
 | 12:10 | Cloud and Your FOSS Customize Own Distro  | Ko Ko Ye  |  Cloud - OpenStack, Juju Charms and Desktop Own OS Customization and Differences | linux, distro  | Links  | Slides  |
 | 12:20 | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
 | 12:30 | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
