@@ -48,15 +48,15 @@ End of lightning talks: 13:00pm
 
 Date: Saturday, March 24, 2018
 
-Time: 10:00am - 10:30am
+Time: 11:30am - 12:00am
 
 | Time | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
 |---|---|---|---|---|---|---|
-| 10:00 | Lightning Talk Rules  | FOSSASIA Moderator  |  What are the rules of lighting talks | lightning talks  | Links  | Slides  |
-| 10.05 | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
-| 10.10 | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
-| 10:15 | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
-| 10:20 | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
-| 10:25 | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
+| 11:30 | Lightning Talk Rules  | FOSSASIA Moderator  |  What are the rules of lighting talks | lightning talks  | Links  | Slides  |
+| 11.35 | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
+| 11.40 | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
+| 11:45 | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
+| 11:50 | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
+| 11:55 | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
 
 End of lightning talks: 10:30am
