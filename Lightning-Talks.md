@@ -57,7 +57,7 @@ Time: 11:30am - 12:00am
 |---|---|---|---|---|---|---|
 | 11:30 | Lightning Talk Rules  | FOSSASIA Moderator  |  What are the rules of lighting talks | lightning talks  | Links  | Slides  |
 | 11.35 | How a coding bootcamp helped me in my Tech career  | Anukrity Jain |  My personal experience and Leanings from a bootcamp| coding bootcamp| Links  | Slides  |
-| 11.40 | My Codeheat 2017 Story  | Manish Devgan|  How I became the Grand Prize Winner of FOSSASIA Codeheat 2017| Talk Lightning-Talk | [gabru-md](https://github.com/gabru-md)  | Slides  |
+| 11.40 | My Codeheat 2017 Story  | [Manish Devgan](https://facebook.com/gabrumd) |  How I became the Grand Prize Winner of FOSSASIA Codeheat 2017| Talk Lightning-Talk | [gabru-md](https://github.com/gabru-md)  | Slides  |
 | 11:45 | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
 | 11:50 | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
 | 11:55 | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
