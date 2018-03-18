@@ -43,7 +43,7 @@ The exact lightning talks session slot will be decided asap.
 | 12:40 | Orchard CMS  | [Benedek Farkas](https://github.com/BenedekFarkas)  |  Free and open-source CMS based on ASP.NET that shines in the hands of experienced developers with its flexibility and extensibility. | .NET, CMS, web development  | [orchardproject.net](http://orchardproject.net)  | demo only  |
 | 12:45 |Debian Open Source programs, GSoC and Free RTC| Jaminy Prabaharan  | Getting started with open source with Debian| GSoc, Debian | https://wiki.debian.org/SummerOfCode2018  | Slides  |
 | 12:50 | My Codeheat 2017 Story| [Manish Devgan](https://facebook.com/gabrumd) |   How I became the Grand Prize Winner of FOSSASIA Codeheat 2017 | Talk Lightning-Talk | [gabru-md](https://github.com/gabru-md) | Slides  |
-| 12:55 | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
+| 12:55 | My Codeheat 2017 Story | [Parth Shandilya](https://twitter.com/shandilyaparth1) |   How I became the Grand Prize Winner of FOSSASIA Codeheat 2017 | Talk Lightning-Talk  | [ParthS007](https://github.com/ParthS007)  | Slides  |
 
 End of lightning talks: 13:00pm
 
