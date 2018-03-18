@@ -42,7 +42,7 @@ The exact lightning talks session slot will be decided asap.
 | 12:35 | The posit number type and our implementations in C# and on FPGA  | [Álmos Szabó](https://github.com/ifjmacila)  |  Posit is a new number format proposed by Dr. John Gustafson to overcome the weaknesses of the IEEE 754 floating point standard. We have made an open source implementation in C# and automatically created an FPGA implementation using Hastlayer. | posit, unum, .NET, FPGA  | [GitHub](https://github.com/Lombiq/Arithmetics/tree/issue/HAST-136)  | Slides  |
 | 12:40 | Orchard CMS  | [Benedek Farkas](https://github.com/BenedekFarkas)  |  Free and open-source CMS based on ASP.NET that shines in the hands of experienced developers with its flexibility and extensibility. | .NET, CMS, web development  | [orchardproject.net](http://orchardproject.net)  | demo only  |
 | 12:45 |Debian Open Source programs, GSoC and Free RTC| Jaminy Prabaharan  | Getting started with open source with Debian| GSoc, Debian | https://wiki.debian.org/SummerOfCode2018  | Slides  |
-| 12:50 | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
+| 12:50 | My Codeheat 2017 Story| [Manish Devgan](https://facebook.com/gabrumd) |   How I became the Grand Prize Winner of FOSSASIA Codeheat 2017 | Talk Lightning-Talk | [gabru-md](https://github.com/gabru-md) | Slides  |
 | 12:55 | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
 
 End of lightning talks: 13:00pm
@@ -57,7 +57,7 @@ Time: 11:30am - 12:00am
 |---|---|---|---|---|---|---|
 | 11:30 | Lightning Talk Rules  | FOSSASIA Moderator  |  What are the rules of lighting talks | lightning talks  | Links  | Slides  |
 | 11.35 | How a coding bootcamp helped me in my Tech career  | Anukrity Jain |  My personal experience and Leanings from a bootcamp| coding bootcamp| Links  | Slides  |
-| 11.40 | My Codeheat 2017 Story  | [Manish Devgan](https://facebook.com/gabrumd) |  How I became the Grand Prize Winner of FOSSASIA Codeheat 2017| Talk Lightning-Talk | [gabru-md](https://github.com/gabru-md)  | Slides  |
+| 11:40 | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
 | 11:45 | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
 | 11:50 | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
 | 11:55 | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
