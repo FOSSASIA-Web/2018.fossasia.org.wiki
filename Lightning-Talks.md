@@ -7,7 +7,7 @@ Please add your lightning talk for the [FOSSASIA](http://2018.fossasia.org) Summ
 Bring your infectious enthusiasm to an audience with a short attention span! Discuss a program, software, hardware, system or technique! Pitch your projects and ideas or try to rally a crew of people to join you! Whatever you bring, make it quick! 
 
 ## Timeslots
-Lightning talk sessions are taking place on Saturday/Day 2 and Sunday/Day 3 of the event. 
+Lightning talk sessions are taking place on Saturday/Day 3 and Sunday/Day 4 of the event. 
 
 Please have a look at the session schedule of the lightning talk slots. The lightning talks have a slot of either 5 or 10 minutes including setup.
 
