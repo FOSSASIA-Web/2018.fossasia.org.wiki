@@ -44,22 +44,3 @@ The exact lightning talks session slot will be decided asap.
 | 13:10 |Debian Open Source programs, GSoC and Free RTC| Jaminy Prabaharan  | Getting started with open source with Debian| GSoc, Debian | https://wiki.debian.org/SummerOfCode2018  | Slides  |
 | 13:15 | My Codeheat 2017 Story| [Manish Devgan](https://facebook.com/gabrumd) |   How I became the Grand Prize Winner of FOSSASIA Codeheat 2017 | Talk Lightning-Talk | [gabru-md](https://github.com/gabru-md) | Slides  |
 | 13:20 | My Codeheat 2017 Story | [Parth Shandilya](https://twitter.com/shandilyaparth1) |   How I became the Grand Prize Winner of FOSSASIA Codeheat 2017 | Talk Lightning-Talk  | [ParthS007](https://github.com/ParthS007)  | Slides  |
-
-End of lightning talks: 13:30pm
-
-### Lightning Talks - Database Track
-
-Date: Saturday, March 24, 2018
-
-Time: 11:30am - 12:00am
-
-| Time | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
-|---|---|---|---|---|---|---|
-| 11:30 | Lightning Talk Rules  | FOSSASIA Moderator  |  What are the rules of lighting talks | lightning talks  | Links  | Slides  |
-| 11.35 | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
-| 11:40 | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
-| 11:45 | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
-| 11:50 | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
-| 11:55 | Title  | Speaker  |  Description | Tags  | Links  | Slides  |
-
-End of lightning talks: 10:30am
